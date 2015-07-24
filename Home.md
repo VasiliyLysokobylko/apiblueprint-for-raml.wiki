@@ -2,6 +2,6 @@
 
 
 
-### [Getting Started page.]()
+### [Getting Started page.](https://github.com/VasiliyLysokobylko/apiblueprint-for-raml/wiki/Getting-Started)
 
-### [API Blueprint to RAML converter features]()
+### [API Blueprint to RAML converter features](https://github.com/VasiliyLysokobylko/apiblueprint-for-raml/wiki/Features)
