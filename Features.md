@@ -17,7 +17,6 @@
 + Resource model section
 + Action section
 
-### Feature features
+### Features
 
 + RAML resource optimizer
-+ Example formatter
